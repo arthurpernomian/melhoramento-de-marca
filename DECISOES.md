@@ -39,3 +39,5 @@
   acabou de fazer." Pediu também: "Mande o método que você está usando para esse tratamento de imagens e criação da imagem reestruturada".
 - **Método oficial das imagens: Verti v2.** O usuário enviou o método, o atlas em PDF e o kit: "Substitua por esse método e mande um teste para mim".
   Arquivos em `docs/metodo-verti/`. O método anterior ficou só como histórico.
+
+- **23/12/2026, comparação de geradores:** "Roda o mesmo pedido no OpenArt para comparar". Resultado em `docs/metodo-verti/rodada-5.md`.
