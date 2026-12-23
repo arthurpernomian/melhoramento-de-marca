@@ -19,3 +19,4 @@
   Por isso, dados e fotos de clientes ficam só no Drive.
 - **Permissões do PC (tarefa 001):** "A e B ok" (copiar as do `Recriando-videos`; liberar git sem push, ffmpeg, Python e Blender) e
   "C - Continuar perguntando os dois." (gerar imagem no OpenArt e `git push`).
+- **Automação de Instagram:** "Vamos criar uma automação desse instagram". Conta e escopo a confirmar.
