@@ -11,6 +11,8 @@
 ## Em andamento
 - Chaves da OpenAI e da ElevenLabs dão 401: são enviadas, mas no formato errado (diagnóstico de 23/12). Apagar as duas no
   ambiente e cadastrar de novo: OpenAI em `Authorization` com `Bearer`; ElevenLabs em `xi-api-key`, sem prefixo.
+  Recadastradas em 23/12 e o erro continuou igual. Não trava o trabalho: os conectores da ElevenLabs (voz) e do OpenArt
+  (imagem) respondem sem essas chaves.
 - Automação do Instagram da empresa nova: proposta em `docs/instagram.md`.
 - iFood responde 403 a acesso automático da nuvem. Cardápio: pedir prints ou o link aberto no navegador do PC.
 
