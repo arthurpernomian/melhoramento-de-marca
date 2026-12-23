@@ -1,5 +1,9 @@
 # Estado do projeto (23/12/2026)
 
+> **Mais recente (23/12/2026):** `docs/estudo-fotografia.md` foi reescrito (versão 2) e traz o método atual: foto real como base, IA só em
+> remendo pequeno, nada de texto na imagem nem rosto refeito. Aguarda avaliação do usuário. Próximo passo: testar com fotos reais dele.
+> Se algo abaixo contradisser isso, vale esta nota.
+
 ## Feito
 - Repositório público `arthurpernomian/melhoramento-de-marca` e divisão PC / NUVEM.
 - Ambiente próprio na nuvem, `melhoramento-de-marca`: mesma instalação e rede aberta do `Canal-Hist-rias-Stickerman`.
