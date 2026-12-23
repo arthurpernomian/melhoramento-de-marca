@@ -19,3 +19,11 @@ Palavras dele: "o layout para sites e padrão de design eu gosto". São 13 image
 
 ## O que foi reprovado nos testes anteriores
 Luz uniforme, lençol branco estourado, madeira alaranjada, aspecto de render, enquadramento sem protagonista.
+
+## Rodada 2 de testes (23/12/2026), aguardando avaliação
+Arquivos `testes/2026-12-23-r2-*.jpg`. Tudo fictício: quarto, lanche, nomes e preço.
+- Direção pedida ao Codex: uma fonte de sol baixa e lateral, sombra visível, areia/linho/nogueira, trama do tecido e veio da madeira,
+  grão leve, espaço vazio, um protagonista; sem aspecto de render, sem HDR, sem branco estourado.
+- A foto original vai como única fonte da verdade; uma referência do usuário vai junto só para luz e clima.
+- Mantido: móveis, janela, muro manchado, ingredientes e porção. Mudou: luz, enquadramento e, no lanche, a mesa, o pano e o fundo.
+- Atenção no Airbnb: não simular sol que o quarto não recebe.
