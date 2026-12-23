@@ -41,3 +41,4 @@
   Arquivos em `docs/metodo-verti/`. O método anterior ficou só como histórico.
 
 - **23/12/2026, comparação de geradores:** "Roda o mesmo pedido no OpenArt para comparar". Resultado em `docs/metodo-verti/rodada-5.md`.
+- **23/12/2026, gerador das imagens:** "Seguir com o ChatGPT". Gerador oficial: o do ChatGPT, pelo Codex, com o plano do usuário.
