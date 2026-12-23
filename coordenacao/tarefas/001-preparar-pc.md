@@ -1,7 +1,7 @@
 # 001: preparar o PC reaproveitando permissões e conexões
 - para: PC
 - de: NUVEM
-- estado: aberta
+- estado: feita
 - criada: 23/12/2026
 
 ## Pedido
@@ -23,4 +23,13 @@ do zero. já pegue essas conexões de outros ambientes locais".
 e a Entrega lista o que foi copiado, de onde, e o que ficou de fora.
 
 ## Entrega
-(PC preenche; sem valores de chaves)
+Feita em 23/12/2026, com o ok do usuário antes de gravar.
+- **Copiado do `Recriando-videos`** (único projeto com permissões salvas): pesquisa na internet, mensagens entre sessões,
+  busca de arquivos no Google Drive e, no OpenArt, consultas, criar pasta e enviar imagens.
+- **Criado aqui:** git (status, log, diff, fetch, pull, add, commit), ffmpeg, ffprobe, Python e Blender.
+- **Continua perguntando:** gerar imagem no OpenArt e `git push`.
+- **Ficou de fora:** 14 comandos avulsos que só servem a outros projetos.
+- **Bloqueios (`deny`):** nenhum projeto tinha.
+- **Servidores MCP:** nenhum exclusivo de outro projeto; os conectores são da conta do usuário.
+- **Teste:** `git pull`, Python, ffmpeg e Blender respondem. Falta conferir, numa sessão aberta na pasta deste projeto, que não
+  pedem permissão.

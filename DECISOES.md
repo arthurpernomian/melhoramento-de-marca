@@ -17,3 +17,5 @@
   máquina nova, instalar de novo.
 - **Repositório público:** criado pelo usuário como `arthurpernomian/melhoramento-de-marca`: "I made the public GitHub repository".
   Por isso, dados e fotos de clientes ficam só no Drive.
+- **Permissões do PC (tarefa 001):** "A e B ok" (copiar as do `Recriando-videos`; liberar git sem push, ffmpeg, Python e Blender) e
+  "C - Continuar perguntando os dois." (gerar imagem no OpenArt e `git push`).
