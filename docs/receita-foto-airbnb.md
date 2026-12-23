@@ -1,6 +1,6 @@
 # Receita de foto de Airbnb: rascunho 1
 
-**Situação: aguardando a avaliação do usuário.** Teste: `testes/2026-12-23-quarto-ficticio.jpg` (quarto fictício, gerado por IA).
+**Situação: não aprovada (23/12): faltam ângulos novos. Ver `estudo-fotografia.md`.** Teste: `testes/2026-12-23-quarto-ficticio.jpg` (quarto fictício, gerado por IA).
 
 Ferramenta: Codex com o login do ChatGPT (`codex exec`, ferramenta de imagem embutida, sem chave de API).
 

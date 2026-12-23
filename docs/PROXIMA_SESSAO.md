@@ -10,7 +10,7 @@
 - Codex: plugin 1.0.6 e programa 0.180.0 instalados na máquina atual da nuvem, que é temporária.
 
 ## Em andamento
-- OpenAI pelo plano do ChatGPT: login do Codex feito e edição de foto testada em 23/12. Receita em `docs/receita-foto-airbnb.md`, aguarda avaliação.
+- Fotos: usuário quer perspectivas novas sem mudar os objetos. Estudo, teste e método proposto em `docs/estudo-fotografia.md`, aguardam avaliação. Imagem pelo Codex com o plano do ChatGPT (login feito).
 - Automação do Instagram da empresa nova: proposta em `docs/instagram.md`.
 - iFood responde 403 a acesso automático da nuvem. Cardápio: pedir prints ou o link aberto no navegador do PC.
 
