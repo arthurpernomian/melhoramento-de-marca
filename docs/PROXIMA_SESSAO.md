@@ -9,11 +9,13 @@
 - Codex: plugin 1.0.6 e programa 0.180.0 instalados na máquina atual da nuvem, que é temporária.
 
 ## Em andamento
-- Chaves da OpenAI e da ElevenLabs cadastradas no ambiente novo, mas os testes ainda deram 401. Testar de novo.
-- Automação de Instagram: "Vamos criar uma automação desse instagram" (usuário, 23/12/2026). Falta saber qual conta e o que automatizar.
+- Chaves da OpenAI e da ElevenLabs dão 401: são enviadas, mas no formato errado (diagnóstico de 23/12). Apagar as duas no
+  ambiente e cadastrar de novo: OpenAI em `Authorization` com `Bearer`; ElevenLabs em `xi-api-key`, sem prefixo.
+- Automação do Instagram da empresa nova: proposta em `docs/instagram.md`.
 - iFood responde 403 a acesso automático da nuvem. Cardápio: pedir prints ou o link aberto no navegador do PC.
 
 ## Pendências do usuário
+- Criar a conta profissional do Instagram e conectá-la no Buffer.
 - Login do Codex.
 - Nome da empresa (o atual é provisório).
 - Ok nas duas propostas do `CLAUDE.md`.
