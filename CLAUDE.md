@@ -1,0 +1,24 @@
+# Melhoramento de marca: instruções do projeto
+
+**Toda sessão começa lendo, nesta ordem:** `COLABORACAO.md` (quem faz o quê), `docs/PROXIMA_SESSAO.md` (estado atual)
+e `DECISOES.md` (o que o usuário decidiu, com data e as palavras dele).
+
+## O que é
+Empresa de melhoramento de marca.
+1. **Agora:** fotos de anúncios do Airbnb mal tiradas, mal posicionadas ou que não valorizam o imóvel.
+2. **Agora:** cardápios do iFood.
+3. **Futuro:** criação de sites e de Instagram.
+
+## Regras
+- Decisão do usuário vai para `DECISOES.md` no mesmo dia, com data e as palavras dele.
+- O que ele aprovar (estilo, formato, tom, receita de edição) vira referência fixa. Não mudar sem pedido.
+- Nunca apagar trabalho final pronto. A imagem original recebida também nunca é sobrescrita.
+- **Este repositório é público.** Nada de cliente aqui: foto, nome, endereço, link de anúncio, contato, preço ou proposta.
+  Tudo isso fica no Google Drive.
+- Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.
+- Arquivos pesados não vão para o git (ver `COLABORACAO.md`, parte 7).
+
+## Propostas, aguardando o ok do usuário (23/12/2026)
+- **Melhorar sem inventar:** corrigir luz, cor, enquadramento, perspectiva e bagunça solta. Não criar cômodo, vista, móvel,
+  ingrediente ou porção que não existe: quem compra compararia com o real, e o anfitrião ou restaurante é quem responderia.
+- **Imagem de terceiros:** antes de publicar ou usar como portfólio, ter a autorização do dono do anúncio.

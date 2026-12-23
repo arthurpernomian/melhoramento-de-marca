@@ -1,0 +1,19 @@
+# Decisões do usuário
+
+## 23/12/2026
+- **Negócio:** "Vamos criar uma empresa de melhoramento de marca. vou pegar imagens de airbnb que estão mau posicionadas e mau
+  tiradas ou que não valorizam e reestruturar elas. Vou fazer isso em cardapios do ifood e penso no futuro ampliar para a
+  criação de sites e criação de instagram."
+- **Ambiente próprio:** "Eu estou usando o ambiente historias stickerman pelas conexoes e coisas que ele já tem, mas eu queria
+  separar. clone tudo desse ambiente e crie um outro"
+- **Repositório próprio:** "Crie um repositorio tambem"
+- **Duas sessões:** "separe esse projeto em duas sessões. uma local e uma na nuvem ( que é essa). Ambas sao o mesmo projeto e vao
+  conversar juntas, mas cada uma vai fazer o que faz melhor." e "A local é para tarefas mais pesadas normalmente e a na nuvem
+  pesquisar e internet."
+- **Permissões locais:** "Tem algumas sessões locais aqui que já tem algumas permissões a mais. quero que a nossa não tenha que se
+  adaptar do zero. já pegue essas conexões de outros ambientes locais"
+- **Plugin do Codex (OpenAI):** o usuário mandou `/plugin marketplace add openai/codex-plugin-cc` e
+  `/plugin install codex@openai-codex`. Instalado na sessão da nuvem, versão 1.0.6. A máquina da nuvem é temporária: numa
+  máquina nova, instalar de novo.
+- **Repositório público:** criado pelo usuário como `arthurpernomian/melhoramento-de-marca`: "I made the public GitHub repository".
+  Por isso, dados e fotos de clientes ficam só no Drive.

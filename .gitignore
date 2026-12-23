@@ -1,0 +1,12 @@
+# segredos e permissões de cada máquina
+.env*
+.claude/settings.local.json
+# arquivos pesados ficam no Drive
+*.mp4
+*.mov
+*.psd
+*.blend
+*.zip
+_trab/
+# dados de cliente (repositório público)
+clientes/
