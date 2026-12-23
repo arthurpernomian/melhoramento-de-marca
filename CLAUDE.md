@@ -15,6 +15,9 @@ Empresa de melhoramento de marca.
 - Nunca apagar trabalho final pronto. A imagem original recebida também nunca é sobrescrita.
 - **Este repositório é público.** Nada de cliente aqui: foto, nome, endereço, link de anúncio, contato, preço ou proposta.
   Tudo isso fica no Google Drive.
+- **Imagem para cliente nunca leva texto** (nem título, preço, logo ou etiqueta). O texto é do site (usuário, 23/12/2026).
+- **Direção das fotos:** luxo e minimalismo por ângulo, luz e sombra, sem alterar as características originais do imóvel
+  (usuário, 23/12/2026).
 - Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.
 - Arquivos pesados não vão para o git (ver `COLABORACAO.md`, parte 7).
 

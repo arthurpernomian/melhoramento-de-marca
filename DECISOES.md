@@ -28,3 +28,8 @@
   mas quero que voce coloque perspectivas diferentes". A receita rascunho 1 não foi aprovada.
 - **Imagens de teste reprovadas:** "As imagens que você criou estão pessimas. só a primeira estava decente. Não tem só imagens de ambientes.
   o layout para sites e padrão de design eu gosto". Enviou 13 referências; ver `docs/referencia-visual.md`. Depois: "Monte outras imagens teste".
+- **Estudo de fotografia reprovado:** "o estudo de fotografia está errado ou imcompleto. precisa ser melhorado. só após as referencias deram
+  resultados satisfatórios."
+- **Sem texto na imagem:** "quando você for gerar uma imagem para o cliente, nunca coloque texto na imagem. o texto é para o site."
+- **Sentimento, luxo e minimalismo:** "Eu quero que voce entenda como passar sentimento através de uma imagem usando angulo, luz, sombra.
+  quero que passe uma imagem de luxo e minimalismo sem alterar as características originais do imóvel"
