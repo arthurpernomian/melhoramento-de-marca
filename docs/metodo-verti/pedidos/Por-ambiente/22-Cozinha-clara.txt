@@ -1,0 +1,5 @@
+Edite a imagem 1. A imagem 2 (22, cozinha clara) orienta somente o comportamento da luz e dos materiais descrito a seguir. Mantenha o ponto de vista, o recorte e a proporção da imagem 1. Preserve todos os objetos, encontros de paredes, acessos, escala, cores, aberturas, acabamentos e a vista. Não transfira arquitetura ou objetos da segunda imagem.
+
+Preserve uma transição suave da abertura clara até a superfície da ilha. Retenha pequenos brilhos onde a fonte é visível. Não redesenhe o reflexo do piso, a quantidade de cabos e bancos ou a cor dos armários. Não adicione iluminação inferior nem paisagem à janela.
+
+Aplique somente os ajustes compatíveis com o conteúdo da primeira imagem. Se algo não existir nela, deixe a região como está. Não reconstrua partes ocultas nem remova danos. Se não houver informação suficiente para recuperar detalhe, não o invente. Preserve reflexos, sombras coerentes e textura natural, sem filtro geral, grão simulado ou desfoque artificial. Devolva uma única imagem sem texto.

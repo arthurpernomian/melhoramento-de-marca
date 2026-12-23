@@ -1,0 +1,5 @@
+Edite a imagem 1. A imagem 2 (17, concreto e lago) orienta somente o comportamento da luz e dos materiais descrito a seguir. Mantenha o ponto de vista, o recorte e a proporção da imagem 1. Preserve todos os objetos, encontros de paredes, acessos, escala, cores, aberturas, acabamentos e a vista. Não transfira arquitetura ou objetos da segunda imagem.
+
+Use a referência para separar o exterior difuso e claro das paredes internas mais escuras. Se já houver luminária acesa, conserve o calor localizado em torno dela. Proteja as bordas de galhos e montantes. Não adicione árvore, lago, névoa, simetria, luminária ou altura de teto.
+
+Aplique somente os ajustes compatíveis com o conteúdo da primeira imagem. Se algo não existir nela, deixe a região como está. Não reconstrua partes ocultas nem remova danos. Se não houver informação suficiente para recuperar detalhe, não o invente. Preserve reflexos, sombras coerentes e textura natural, sem filtro geral, grão simulado ou desfoque artificial. Devolva uma única imagem sem texto.

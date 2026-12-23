@@ -37,3 +37,5 @@
   pessoa. isso eu não quero que aconteça. eu quero que pareca uma imagem tirada por uma câmera profissional e por um fotografo profissional"
 - **Tratamento por código (rodada 4) reprovado e descartado:** "está horrivel. parece uma foto amadora. péssimo. descarte esse jeito que voce
   acabou de fazer." Pediu também: "Mande o método que você está usando para esse tratamento de imagens e criação da imagem reestruturada".
+- **Método oficial das imagens: Verti v2.** O usuário enviou o método, o atlas em PDF e o kit: "Substitua por esse método e mande um teste para mim".
+  Arquivos em `docs/metodo-verti/`. O método anterior ficou só como histórico.

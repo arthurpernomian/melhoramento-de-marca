@@ -1,0 +1,1 @@
+Parta da última versão aprovada. A original é a segunda imagem e serve para conferir [elemento]. Limite a intervenção à área [delimitação]. Corrija apenas [defeito]. Preserve a transição normal entre [superfície A] e [superfície B]. Não altere enquadramento, objetos, cores nem luz do restante da imagem. Se o detalhe já existe no original, prefira recuperá-lo da própria origem.

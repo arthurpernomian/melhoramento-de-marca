@@ -1,0 +1,5 @@
+Edite a imagem 1. A imagem 2 (19, cozinha grafite) orienta somente o comportamento da luz e dos materiais descrito a seguir. Mantenha o ponto de vista, o recorte e a proporção da imagem 1. Preserve todos os objetos, encontros de paredes, acessos, escala, cores, aberturas, acabamentos e a vista. Não transfira arquitetura ou objetos da segunda imagem.
+
+Preserve a separação entre tampo, face vertical e base da ilha. Revele detalhe nas frentes escuras sem levantar o ponto preto da cena toda. Conserve a origem dos reflexos nas torneiras. Não aplique acabamento grafite a superfícies claras. Não crie fitas de luz, velas ou nichos.
+
+Aplique somente os ajustes compatíveis com o conteúdo da primeira imagem. Se algo não existir nela, deixe a região como está. Não reconstrua partes ocultas nem remova danos. Se não houver informação suficiente para recuperar detalhe, não o invente. Preserve reflexos, sombras coerentes e textura natural, sem filtro geral, grão simulado ou desfoque artificial. Devolva uma única imagem sem texto.

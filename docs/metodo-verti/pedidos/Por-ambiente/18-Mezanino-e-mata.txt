@@ -1,0 +1,5 @@
+Edite a imagem 1. A imagem 2 (18, mezanino e mata) orienta somente o comportamento da luz e dos materiais descrito a seguir. Mantenha o ponto de vista, o recorte e a proporção da imagem 1. Preserve todos os objetos, encontros de paredes, acessos, escala, cores, aberturas, acabamentos e a vista. Não transfira arquitetura ou objetos da segunda imagem.
+
+Aproveite somente a diferença entre sombra fria e madeira com reflexo mais quente, se essas cores já existirem na origem. O assento e o acesso aos móveis devem continuar identificáveis. Não escureça todo o ambiente nem transfira o ponto de vista alto, a chuva, o guarda-corpo ou as pedras.
+
+Aplique somente os ajustes compatíveis com o conteúdo da primeira imagem. Se algo não existir nela, deixe a região como está. Não reconstrua partes ocultas nem remova danos. Se não houver informação suficiente para recuperar detalhe, não o invente. Preserve reflexos, sombras coerentes e textura natural, sem filtro geral, grão simulado ou desfoque artificial. Devolva uma única imagem sem texto.

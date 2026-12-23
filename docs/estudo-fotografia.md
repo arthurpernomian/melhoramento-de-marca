@@ -1,5 +1,7 @@
 # Estudo de fotografia, versão 2 (23/12/2026)
 
+> **Substituído pelo método Verti v2** (`metodo-verti/metodo-v2.md`, 23/12/2026). Fica só como consulta; em conflito, vale o Verti.
+
 A versão 1 foi reprovada: "o estudo de fotografia está errado ou imcompleto". Ela só dizia onde pôr a câmera. Faltava o principal:
 luz, sombra, cor e o sentimento que cada escolha passa. A versão 1 está no histórico do git.
 
@@ -50,7 +52,7 @@ A IA que recebe a foto e devolve outra **redesenha todos os pontos**: textura li
 Pedir "não mude nada" reduz, mas não impede. A solução é mudar o método.
 
 ## 5 e 6. Método
-O método de tratamento por código foi **reprovado e descartado** pelo usuário em 23/12/2026. Ver `metodo-imagens.md`.
+O método de tratamento por código foi **reprovado e descartado** pelo usuário em 23/12/2026. Ver `metodo-verti/`.
 Ângulo novo continua mais seguro com várias fotos reais do mesmo cômodo.
 
 ## 7. Continua valendo

@@ -1,0 +1,5 @@
+Edite a imagem 1. A imagem 2 (23, escada de madeira) orienta somente o comportamento da luz e dos materiais descrito a seguir. Mantenha o ponto de vista, o recorte e a proporção da imagem 1. Preserve todos os objetos, encontros de paredes, acessos, escala, cores, aberturas, acabamentos e a vista. Não transfira arquitetura ou objetos da segunda imagem.
+
+Aproveite a diferença existente entre faces iluminadas da madeira e vãos escuros. Limite qualquer calor à área que já recebe luz quente. Mantenha a cor da luz natural ao fundo. Nenhum degrau, apoio, corrimão ou proteção pode mudar. Não recrie o desenho em balanço.
+
+Aplique somente os ajustes compatíveis com o conteúdo da primeira imagem. Se algo não existir nela, deixe a região como está. Não reconstrua partes ocultas nem remova danos. Se não houver informação suficiente para recuperar detalhe, não o invente. Preserve reflexos, sombras coerentes e textura natural, sem filtro geral, grão simulado ou desfoque artificial. Devolva uma única imagem sem texto.

@@ -1,7 +1,7 @@
 # Estado do projeto (23/12/2026)
 
-> **Mais recente (23/12/2026):** o tratamento por código foi reprovado e descartado. Métodos, pedidos e avaliações em
-> `docs/metodo-imagens.md`. Nenhum método está aprovado; o usuário pediu para ver o método. Imagem de cliente: sem texto, sem rosto refeito.
+> **Mais recente (23/12/2026):** método oficial é o **Verti v2** (`docs/metodo-verti/metodo-v2.md`), enviado pelo usuário. Rodada 5 em teste.
+> O kit com as 10 referências e o PDF está com o usuário; guardar no Drive, pois a cópia desta máquina é temporária.
 
 ## Feito
 - Repositório público `arthurpernomian/melhoramento-de-marca` e divisão PC / NUVEM.

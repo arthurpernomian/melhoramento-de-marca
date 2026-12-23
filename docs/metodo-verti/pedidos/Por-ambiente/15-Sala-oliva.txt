@@ -1,0 +1,5 @@
+Edite a imagem 1. A imagem 2 (15, sala oliva) orienta somente o comportamento da luz e dos materiais descrito a seguir. Mantenha o ponto de vista, o recorte e a proporção da imagem 1. Preserve todos os objetos, encontros de paredes, acessos, escala, cores, aberturas, acabamentos e a vista. Não transfira arquitetura ou objetos da segunda imagem.
+
+Em superfícies que já recebem luz lateral, mantenha o desenho do claro ao atravessar a quina. Dê leve separação aos planos do tecido e do tampo sem inventar trama. Conserve o calor da madeira e a sombra sob os móveis. Não acrescente a poltrona, o sofá, a vegetação nem as manchas solares da referência.
+
+Aplique somente os ajustes compatíveis com o conteúdo da primeira imagem. Se algo não existir nela, deixe a região como está. Não reconstrua partes ocultas nem remova danos. Se não houver informação suficiente para recuperar detalhe, não o invente. Preserve reflexos, sombras coerentes e textura natural, sem filtro geral, grão simulado ou desfoque artificial. Devolva uma única imagem sem texto.

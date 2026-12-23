@@ -1,0 +1,5 @@
+Edite a imagem 1. A imagem 2 (16, sala e jardim) orienta somente o comportamento da luz e dos materiais descrito a seguir. Mantenha o ponto de vista, o recorte e a proporção da imagem 1. Preserve todos os objetos, encontros de paredes, acessos, escala, cores, aberturas, acabamentos e a vista. Não transfira arquitetura ou objetos da segunda imagem.
+
+Trabalhe apenas o equilíbrio entre a vegetação que já aparece pela janela e o estofado em primeiro plano. Deixe as áreas mais iluminadas do exterior acima da claridade do ambiente, respeitando os reflexos do vidro. Preserve a malha de caixilhos e a posição de cada planta. Sem paisagem nova, halos ou luz de folhas inventada.
+
+Aplique somente os ajustes compatíveis com o conteúdo da primeira imagem. Se algo não existir nela, deixe a região como está. Não reconstrua partes ocultas nem remova danos. Se não houver informação suficiente para recuperar detalhe, não o invente. Preserve reflexos, sombras coerentes e textura natural, sem filtro geral, grão simulado ou desfoque artificial. Devolva uma única imagem sem texto.
