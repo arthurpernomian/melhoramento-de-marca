@@ -23,3 +23,6 @@
 - **Instagram:** "O instagram é da empresa nova." O e-mail da empresa foi informado no chat e não entra aqui (repositório público).
 - **OpenAI pelo plano do ChatGPT:** "Quero que você use o meu plano do gpt. Se esse não for o API, vamos usar outra". Caminho: Codex
   com login do ChatGPT. A chave de API da OpenAI fica sem uso, sem comprar créditos.
+- **Fotos: ângulo e perspectiva, não só correção:** "Eu não quero que vc simplesmente melhore a foto. No estudo de fotografia voce deve
+  ter estudado angulo de camera, como valorizar mais... essas coisas. Não quero que você altere os objetos e caracteristica originais,
+  mas quero que voce coloque perspectivas diferentes". A receita rascunho 1 não foi aprovada.
