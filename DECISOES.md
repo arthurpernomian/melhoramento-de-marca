@@ -26,3 +26,5 @@
 - **Fotos: ângulo e perspectiva, não só correção:** "Eu não quero que vc simplesmente melhore a foto. No estudo de fotografia voce deve
   ter estudado angulo de camera, como valorizar mais... essas coisas. Não quero que você altere os objetos e caracteristica originais,
   mas quero que voce coloque perspectivas diferentes". A receita rascunho 1 não foi aprovada.
+- **Imagens de teste reprovadas:** "As imagens que você criou estão pessimas. só a primeira estava decente. Não tem só imagens de ambientes.
+  o layout para sites e padrão de design eu gosto". Enviou 13 referências; ver `docs/referencia-visual.md`. Depois: "Monte outras imagens teste".
