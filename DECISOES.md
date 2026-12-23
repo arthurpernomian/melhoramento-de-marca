@@ -46,3 +46,4 @@
   coberta na ponta da cama. eu gosto de objetos que agreguem a imagem, mas que não deixe mude características da imagem original. o que eu não quero
   é fazer uma imagem que não é a mesma que a realidade, mas esses objetos, corbertores estratégicos, um tapete, um vasinho, um travesseiro, almofada,
   fronha, testar conjunto de cama de cores diferentes..."
+- **23/12/2026, decoração de referência:** "a 4, mas não coloque flor no vasinho. deixe um vasinhpo simples ou um livro."
