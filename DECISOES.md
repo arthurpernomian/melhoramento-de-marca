@@ -33,3 +33,5 @@
 - **Sem texto na imagem:** "quando você for gerar uma imagem para o cliente, nunca coloque texto na imagem. o texto é para o site."
 - **Sentimento, luxo e minimalismo:** "Eu quero que voce entenda como passar sentimento através de uma imagem usando angulo, luz, sombra.
   quero que passe uma imagem de luxo e minimalismo sem alterar as características originais do imóvel"
+- **Foto não pode parecer IA:** "as fotos de IA parece que tem um aspecto não natural. parece que ela reformula totalmente a imagem ou rosto da
+  pessoa. isso eu não quero que aconteça. eu quero que pareca uma imagem tirada por uma câmera profissional e por um fotografo profissional"

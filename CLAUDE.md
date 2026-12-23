@@ -18,6 +18,8 @@ Empresa de melhoramento de marca.
 - **Imagem para cliente nunca leva texto** (nem título, preço, logo ou etiqueta). O texto é do site (usuário, 23/12/2026).
 - **Direção das fotos:** luxo e minimalismo por ângulo, luz e sombra, sem alterar as características originais do imóvel
   (usuário, 23/12/2026).
+- **A foto real é a base; a IA não refaz a imagem inteira nem rosto de pessoa.** O resultado precisa parecer câmera e fotógrafo
+  profissionais (usuário, 23/12/2026).
 - Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.
 - Arquivos pesados não vão para o git (ver `COLABORACAO.md`, parte 7).
 
