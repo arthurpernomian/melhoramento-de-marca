@@ -10,7 +10,7 @@
 - Codex: plugin 1.0.6 e programa 0.180.0 instalados na máquina atual da nuvem, que é temporária.
 
 ## Em andamento
-- OpenAI: a chave é aceita, mas a conta está sem créditos (429 `credit_balance_exhausted`, 23/12). Até lá, imagem pelo OpenArt.
+- OpenAI: usar o plano do ChatGPT pelo Codex (decisão de 23/12), não a chave de API, que está sem créditos. Falta o login e o teste de imagem.
 - Automação do Instagram da empresa nova: proposta em `docs/instagram.md`.
 - iFood responde 403 a acesso automático da nuvem. Cardápio: pedir prints ou o link aberto no navegador do PC.
 

@@ -21,3 +21,5 @@
   "C - Continuar perguntando os dois." (gerar imagem no OpenArt e `git push`).
 - **Automação de Instagram:** "Vamos criar uma automação desse instagram". Conta e escopo a confirmar.
 - **Instagram:** "O instagram é da empresa nova." O e-mail da empresa foi informado no chat e não entra aqui (repositório público).
+- **OpenAI pelo plano do ChatGPT:** "Quero que você use o meu plano do gpt. Se esse não for o API, vamos usar outra". Caminho: Codex
+  com login do ChatGPT. A chave de API da OpenAI fica sem uso, sem comprar créditos.
