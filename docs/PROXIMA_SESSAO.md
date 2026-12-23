@@ -2,6 +2,7 @@
 
 > **Mais recente (23/12/2026):** método oficial é o **Verti v2** (`docs/metodo-verti/metodo-v2.md`), enviado pelo usuário. Rodada 5 feita e comparada
 > com o OpenArt (`docs/metodo-verti/rodada-5.md`). Gerador escolhido pelo usuário: **ChatGPT, pelo Codex**. Próximo passo: testar com foto real de quarto.
+> Rodada 6 (decoração solta) enviada, aguardando a escolha do usuário: `docs/metodo-verti/rodada-6-decoracao.md`.
 > O kit com as 10 referências e o PDF está com o usuário; guardar no Drive, pois a cópia desta máquina é temporária.
 
 ## Feito

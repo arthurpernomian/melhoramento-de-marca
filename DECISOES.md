@@ -42,3 +42,7 @@
 
 - **23/12/2026, comparação de geradores:** "Roda o mesmo pedido no OpenArt para comparar". Resultado em `docs/metodo-verti/rodada-5.md`.
 - **23/12/2026, gerador das imagens:** "Seguir com o ChatGPT". Gerador oficial: o do ChatGPT, pelo Codex, com o plano do usuário.
+- **23/12/2026, objetos que agregam (muda a regra anterior de não acrescentar nada):** "O que eu gostei no teste da open art foi que ele adicionou a
+  coberta na ponta da cama. eu gosto de objetos que agreguem a imagem, mas que não deixe mude características da imagem original. o que eu não quero
+  é fazer uma imagem que não é a mesma que a realidade, mas esses objetos, corbertores estratégicos, um tapete, um vasinho, um travesseiro, almofada,
+  fronha, testar conjunto de cama de cores diferentes..."

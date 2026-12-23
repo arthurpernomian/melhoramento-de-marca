@@ -20,6 +20,8 @@ Empresa de melhoramento de marca.
   (usuário, 23/12/2026).
 - **A foto real é a base; a IA não refaz a imagem inteira nem rosto de pessoa.** O resultado precisa parecer câmera e fotógrafo
   profissionais (usuário, 23/12/2026).
+- **Decoração solta pode entrar** (manta, almofada, fronha, roupa de cama de outra cor, tapete, vaso), desde que não mude o imóvel nem os móveis
+  (usuário, 23/12/2026). Pedido em `docs/metodo-verti/rodada-6-decoracao.md`.
 - **Método oficial das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
   Não mudar os textos dos pedidos sem ordem do usuário. As 10 referências e o PDF são de terceiros: não entram neste repositório público.
 - Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.
@@ -29,3 +31,4 @@ Empresa de melhoramento de marca.
 - **Melhorar sem inventar:** corrigir luz, cor, enquadramento, perspectiva e bagunça solta. Não criar cômodo, vista, móvel,
   ingrediente ou porção que não existe: quem compra compararia com o real, e o anfitrião ou restaurante é quem responderia.
 - **Imagem de terceiros:** antes de publicar ou usar como portfólio, ter a autorização do dono do anúncio.
+- **Decoração na foto publicada:** o anfitrião precisa ter os objetos no quarto antes de publicar. Enquanto não tiver, a imagem é proposta de decoração.
