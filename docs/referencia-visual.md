@@ -30,4 +30,4 @@ Arquivos `testes/2026-12-23-r2-*.jpg`. Tudo fictício: quarto, lanche, nomes e p
 
 ## Correção depois da avaliação do usuário (23/12/2026)
 - A rodada 2 foi refeita inteira por IA: vale como direção de luz, **não como método de entrega**. Cor deve ser mais contida.
-- Imagem de cliente sem texto; os layouts com título valem só para site. Método atual em `estudo-fotografia.md`.
+- Imagem de cliente sem texto; os layouts com título valem só para site. Métodos em `metodo-imagens.md`.

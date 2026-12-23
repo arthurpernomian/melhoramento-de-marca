@@ -1,6 +1,6 @@
 # Receita de foto de Airbnb: rascunho 1
 
-> **Substituída** pelo método em `estudo-fotografia.md`, partes 5 e 6 (23/12/2026).
+> **Substituída** por `metodo-imagens.md` (23/12/2026).
 
 **Situação: não aprovada (23/12): faltam ângulos novos. Ver `estudo-fotografia.md`.** Teste: `testes/2026-12-23-quarto-ficticio.jpg` (quarto fictício, gerado por IA).
 

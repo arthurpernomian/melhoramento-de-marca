@@ -1,8 +1,7 @@
 # Estado do projeto (23/12/2026)
 
-> **Mais recente (23/12/2026):** `docs/estudo-fotografia.md` foi reescrito (versão 2) e traz o método atual: foto real como base, IA só em
-> remendo pequeno, nada de texto na imagem nem rosto refeito. Aguarda avaliação do usuário. Próximo passo: testar com fotos reais dele.
-> Se algo abaixo contradisser isso, vale esta nota.
+> **Mais recente (23/12/2026):** o tratamento por código foi reprovado e descartado. Métodos, pedidos e avaliações em
+> `docs/metodo-imagens.md`. Nenhum método está aprovado; o usuário pediu para ver o método. Imagem de cliente: sem texto, sem rosto refeito.
 
 ## Feito
 - Repositório público `arthurpernomian/melhoramento-de-marca` e divisão PC / NUVEM.

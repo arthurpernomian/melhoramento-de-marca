@@ -49,29 +49,9 @@ descanso, mas pode fazer um quarto pequeno parecer menor. Num anúncio: capa cla
 A IA que recebe a foto e devolve outra **redesenha todos os pontos**: textura lisa, vincos novos, veio de madeira inventado, rosto diferente.
 Pedir "não mude nada" reduz, mas não impede. A solução é mudar o método.
 
-## 5. Método de entrega (novo)
-1. **A foto real é a base.** Endireitar e nivelar por geometria.
-2. **Cor:** unificar a temperatura, parede neutra, madeira no tom real.
-3. **Luz:** reforçar a direção que já existe, como o fotógrafo faz ao clarear e escurecer por área. Não criar sol nem lâmpada.
-4. **IA só em remendo pequeno:** sob roupa ou cabo solto, dentro de uma máscara. O resto da foto não passa por ela.
-5. **Rosto e pessoa:** só luz e cor. Nunca IA.
-6. **Conferir** contra a original, objeto por objeto.
-
-**Ângulo novo vem de foto nova.** Tratamento endireita e reenquadra, mas não anda pelo quarto. Para ter perspectivas diferentes sem inventar,
-o anfitrião fotografa seguindo um guia nosso (ou nós vamos ao local). As imagens geradas servem para mostrar a ele que ângulo e luz buscar.
-
-### Pedido ao anfitrião
-Lâmpadas apagadas e cortina aberta; celular na lente 1x, apoiado, na altura do peito ou mais baixo; HDR ligado; cama esticada; sem flash. De cada cômodo:
-diagonal dos dois cantos opostos à janela, frontal do móvel principal, na altura do colchão, e dois detalhes de perto. Repetir de manhã e no fim da tarde.
-
-## 6. Teste do método
-`testes/2026-12-23-r4-antes-e-depois.jpg`. A "foto real" do teste também é fictícia.
-- A IA tocou **13,6%** da área: lençol sob as roupas e o cabo, e o objeto do criado-mudo. O resto vem da foto original.
-- Mantidos: vincos, muro manchado, móveis, piso. Mudaram: inclinação (cerca de 8 graus em dois eixos), cor, luz e corte.
-- Limite: a original é escura e pouco nítida, e isso aparece no fundo e ao ampliar. O corte de detalhe foi descartado por falta de definição.
-- Tentar girar a câmera para o lado esticou a cama: reprovado, não usar.
-- `testes/2026-12-23-r3-guia-sentimentos.jpg` são imagens geradas por IA. **Só guia de direção, nunca entrega.**
-- Código em `pesquisa/tratamento-teste/`: as posições foram marcadas à mão para esta foto; ainda não serve para qualquer imagem.
+## 5 e 6. Método
+O método de tratamento por código foi **reprovado e descartado** pelo usuário em 23/12/2026. Ver `metodo-imagens.md`.
+Ângulo novo continua mais seguro com várias fotos reais do mesmo cômodo.
 
 ## 7. Continua valendo
 - Airbnb manda remover foto em que IA ou edição esconda defeito, crie algo ou represente mal o imóvel [8]. Mancha e vista ficam.

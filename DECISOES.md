@@ -35,3 +35,5 @@
   quero que passe uma imagem de luxo e minimalismo sem alterar as características originais do imóvel"
 - **Foto não pode parecer IA:** "as fotos de IA parece que tem um aspecto não natural. parece que ela reformula totalmente a imagem ou rosto da
   pessoa. isso eu não quero que aconteça. eu quero que pareca uma imagem tirada por uma câmera profissional e por um fotografo profissional"
+- **Tratamento por código (rodada 4) reprovado e descartado:** "está horrivel. parece uma foto amadora. péssimo. descarte esse jeito que voce
+  acabou de fazer." Pediu também: "Mande o método que você está usando para esse tratamento de imagens e criação da imagem reestruturada".
