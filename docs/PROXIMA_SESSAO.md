@@ -10,13 +10,12 @@
 - Codex: plugin 1.0.6 e programa 0.180.0 instalados na máquina atual da nuvem, que é temporária.
 
 ## Em andamento
-- OpenAI: usar o plano do ChatGPT pelo Codex (decisão de 23/12), não a chave de API, que está sem créditos. Falta o login e o teste de imagem.
+- OpenAI pelo plano do ChatGPT: login do Codex feito e edição de foto testada em 23/12. Receita em `docs/receita-foto-airbnb.md`, aguarda avaliação.
 - Automação do Instagram da empresa nova: proposta em `docs/instagram.md`.
 - iFood responde 403 a acesso automático da nuvem. Cardápio: pedir prints ou o link aberto no navegador do PC.
 
 ## Pendências do usuário
 - Criar a conta profissional do Instagram e conectá-la no Buffer.
-- Login do Codex.
 - Nome da empresa (o atual é provisório).
 - Ok nas duas propostas do `CLAUDE.md`.
 - Pasta do Drive para originais e finais.
