@@ -1,4 +1,4 @@
-"""Endireita a foto ORIGINAL por calculo, sem IA (em teste, ainda nao aprovado).
+"""Endireita a foto ORIGINAL por calculo, sem IA (teste recusado pelo usuario em 24/12/2026: fora do metodo, nao usar sem ordem dele).
 Uso: python3 endireitar.py original.jpg saida.jpg [topo]
 topo = altura em pixels, na original, logo acima do movel mais alto (o corte comeca ai).
 Corrige a inclinacao da camera. Nao corrige o esticamento da lente. Supoe lente de celular de 26 mm."""

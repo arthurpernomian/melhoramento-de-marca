@@ -39,7 +39,7 @@ Traduzido do texto testado em português; a versão em inglês deste parágrafo 
 - O que resolveu: dizer a quantidade exata ("exactly two stools, never three") e descrever azulejo, janela e pé da mesa um por um.
 - Custo: 118 créditos nas três imagens. Depois do teste, o usuário mandou incluir os estudos no método: Padrão 02.
 
-## Teste: endireitar a foto original antes de gerar (24/12/2026, aguardando aprovação)
+## Teste: endireitar a foto original antes de gerar (24/12/2026, RECUSADO pelo usuário: não usar)
 Mesmo texto do Padrão 02 e mesmo gerador; só a foto de entrada mudou, corrigida por cálculo com `ferramentas/endireitar.py`. Uma amostra por caso.
 
 | | Tombo mediano sem correção | Com correção | Parte da foto mantida |
