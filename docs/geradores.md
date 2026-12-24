@@ -30,3 +30,11 @@ Traduzido do texto testado em português; a versão em inglês deste parágrafo 
 - Com o ajuste, os brancos ficaram um pouco mais escuros que os do OpenArt. Se parecer apagado, tirar "um pouco mais baixo que o normal".
 - Falhas nas amostras: uma cozinha perdeu a faixa de comando acima da porta do forno; um quarto ficou com o guarda-roupa inclinado; a manta ganhou
   franja. Continua obrigatório conferir de perto cada imagem.
+
+## Teste em inglês no OpenArt, com os estudos de realismo (24/12/2026)
+
+- Quarto: uma correção; guarda-roupa quase no prumo e manta sem franja.
+- Cozinha: duas correções. A primeira tirou o terceiro banquinho e refez o pé da mesa, mas criou emendas nos azulejos e canelou o painel liso da janela.
+  A segunda corrigiu isso. Restou a marca do forno, que na foto original não dá para ler e sai com letras inventadas.
+- O que resolveu: dizer a quantidade exata ("exactly two stools, never three") e descrever azulejo, janela e pé da mesa um por um.
+- Custo: 118 créditos nas três imagens. Os estudos continuam sem salvar, por ordem do usuário.

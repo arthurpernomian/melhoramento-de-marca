@@ -29,6 +29,8 @@ Empresa de melhoramento de marca.
   `gerar.py` de lá, sem editar os textos. Tem prioridade sobre os pedidos antigos. Padrão aprovado não se altera; regras em `padroes/README.md`.
 - **Pedido de geração de imagem sempre em inglês americano** (usuário, 24/12/2026: "Quero que você sempre use o ingles americano na geração de
   imagens"), em qualquer gerador. Para o Padrão 01, usar `padroes/01-interiores-natural-en/gerar.py`. A conversa e os documentos seguem em português.
+- **Toda geração parte da foto original recebida, nunca de uma imagem feita com IA**, inclusive ao refazer uma imagem com erro
+  (usuário, 24/12/2026: "sempre use a imagem inicial como referencia [...] nunca faça isso").
 - **Imagem com erro** (objeto inventado ou sumido, móvel torto, marca trocada): corrigir o pedido e gerar de novo, **no máximo duas vezes**. Se o erro
   continuar ou aparecer outro, mandar assim mesmo, dizendo qual é, para o usuário decidir (usuário, 24/12/2026).
 - **Gerador em uso:** OpenArt, GPT Image 2.6 (usuário, 24/12/2026). Receita em `docs/geradores.md`.
