@@ -50,3 +50,7 @@
 - **24/12/2026, segunda opção de decoração:** "gostei da versão 1 também. Que é mais simples. Deixe a versão 1 como opção para ser usada também"
 - **24/12/2026, primeiro teste com fotos reais:** o usuário indicou um anúncio público: "use as fotos dessa casa". Registro sem dados do anúncio em
   `docs/metodo-verti/rodada-7-fotos-reais.md`.
+- **24/12/2026, avaliação da rodada 7:** "Não gostei da imagem 2 cozinha final. está com um aspecto de falso, não sei te falar exatamente o que é que da
+  esse aspecto. Os elementos que tem na imagem e que são simples como banco, você pode mudar o lugar deles na foto reformada. um dos bancos está em baixo
+  da mesa e o outro bem afastado dela. Crie duas versões de imagens, uma mais simples sem colocar ou colocando minimamente obejetos novos; no mesmo padrão
+  da imagem 1 que você tinha me gerado lá em cima"
