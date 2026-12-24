@@ -16,7 +16,7 @@ O Padrão 01 continua guardado e igual. Passo a passo, versões simples e comple
 3. **Fixos com quantidade exata** ("exactly two stools, never three") e detalhe do que a IA costuma trocar: azulejo, painéis da janela, pés de mesa, forno.
 4. **Gerar sempre da foto original**, com `gerar.py` (mostra o pedido) no gerador indicado em `docs/geradores.md`.
 5. **Conferir ampliado** com a lista do Padrão 01 e os critérios 7, 8, 12, 22, 25, 44 e 45.
-6. **Erro:** corrigir o pedido e refazer, no máximo duas vezes. Se continuar, mandar dizendo qual é.
+6. **Erro:** não refazer. Mandar a imagem que saiu, dizendo qual é o defeito (ordem do usuário, 24/12/2026).
 
 Ficam de fora em cômodo sem isso: vidro colorido, cáustica, líquido, condensação, vapor, movimento e névoa (16 a 20, 33, 34, 38 a 40).
 

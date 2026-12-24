@@ -34,8 +34,8 @@ Empresa de melhoramento de marca.
   imagens"), em qualquer gerador. Usar o `gerar.py` do Padrão 02. A conversa e os documentos seguem em português.
 - **Toda geração parte da foto original recebida, nunca de uma imagem feita com IA**, inclusive ao refazer uma imagem com erro
   (usuário, 24/12/2026: "sempre use a imagem inicial como referencia [...] nunca faça isso").
-- **Imagem com erro** (objeto inventado ou sumido, móvel torto, marca trocada): corrigir o pedido e gerar de novo, **no máximo duas vezes**. Se o erro
-  continuar ou aparecer outro, mandar assim mesmo, dizendo qual é, para o usuário decidir (usuário, 24/12/2026).
+- **Uma imagem por pedido:** não gerar de novo para corrigir erro. Mandar a imagem que sair e dizer qual é o defeito (usuário, 24/12/2026: "só me mande a imagem que você gerar").
+- **Comparações sempre lado a lado**, numa imagem só (usuário, 24/12/2026).
 - **Gerador em uso:** OpenArt, GPT Image 2.6 (usuário, 24/12/2026). Receita em `docs/geradores.md`.
 - **Método de base das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
   Não mudar os textos dos pedidos sem ordem do usuário. As 10 referências e o PDF são de terceiros: não entram neste repositório público.

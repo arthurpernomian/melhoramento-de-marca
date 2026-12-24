@@ -38,3 +38,16 @@ Traduzido do texto testado em português; a versão em inglês deste parágrafo 
   A segunda corrigiu isso. Restou a marca do forno, que na foto original não dá para ler e sai com letras inventadas.
 - O que resolveu: dizer a quantidade exata ("exactly two stools, never three") e descrever azulejo, janela e pé da mesa um por um.
 - Custo: 118 créditos nas três imagens. Depois do teste, o usuário mandou incluir os estudos no método: Padrão 02.
+
+## Teste: endireitar a foto original antes de gerar (24/12/2026, aguardando aprovação)
+Mesmo texto do Padrão 02 e mesmo gerador; só a foto de entrada mudou, corrigida por cálculo com `ferramentas/endireitar.py`. Uma amostra por caso.
+
+| | Tombo mediano sem correção | Com correção | Parte da foto mantida |
+|---|---|---|---|
+| Cozinha | 2,30° | 0,19° | 81% |
+| Quarto | 0,87° | 0,10° | 70% |
+
+- Ganho: geladeira, mesa e guarda-roupa retos. Perda: quadro mais fechado; no quarto somem o pé da cama e parte da cômoda.
+- O corte precisa começar logo acima do móvel mais alto; o maior corte possível decepava o guarda-roupa.
+- Quarto: pés do guarda-roupa saíram quadrados (na foto são cilíndricos). O usuário escolheu ficar com o pé reto.
+- Gasto: 122 créditos nas 3 primeiras imagens; uma quarta foi gerada antes da ordem de não refazer.
