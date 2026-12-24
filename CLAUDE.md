@@ -24,8 +24,10 @@ Empresa de melhoramento de marca.
   (usuário, 23/12/2026). Referência aprovada: composição 4, **sem flor no vaso**
   (vaso simples vazio ou um livro). Segunda opção aprovada, mais simples: composição 1 (cama branca e manta areia). Pedido em `docs/metodo-verti/rodada-6-decoracao.md`.
 - **Duas versões por foto:** simples (nenhum ou mínimo objeto novo) e completa. Móveis soltos, como bancos, podem mudar de lugar
-  (usuário, 24/12/2026). Receita em teste: `docs/metodo-verti/rodada-8-realismo.md`.
-- **Método oficial das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
+  (usuário, 24/12/2026). Receita: Padrão 01.
+- **PADRÃO 01 APROVADO (usuário, 24/12/2026):** `padroes/01-interiores-natural/PADRAO.md`. Toda foto de imóvel segue esse passo a passo e usa o
+  `gerar.py` de lá, sem editar os textos. Tem prioridade sobre os pedidos antigos. Padrão aprovado não se altera; regras em `padroes/README.md`.
+- **Método de base das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
   Não mudar os textos dos pedidos sem ordem do usuário. As 10 referências e o PDF são de terceiros: não entram neste repositório público.
 - Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.
 - Arquivos pesados não vão para o git (ver `COLABORACAO.md`, parte 7).

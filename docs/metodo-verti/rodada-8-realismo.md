@@ -1,4 +1,4 @@
-# Rodada 8 · mais realismo e duas versões (24/12/2026), aguardando avaliação do usuário
+# Rodada 8 · mais realismo e duas versões (24/12/2026), aprovada como Padrão 01
 
 Mesmas fotos reais da rodada 7, sempre a partir da original. Pedido do usuário em `DECISOES.md`. Teste interno, sem imagens nem dados do anúncio aqui.
 

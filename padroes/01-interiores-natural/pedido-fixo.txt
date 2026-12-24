@@ -1,0 +1,15 @@
+Use only the built-in image_gen tool (no API key, no CLI, no code-based editing), once, passing the attached image as input, and save the result unchanged in the current directory as foto.png. Pass the following request to the tool literally:
+
+Edite a foto anexada, um cômodo real de um apartamento de temporada. Deve parecer a mesma foto, tirada no mesmo dia por um fotógrafo de interiores, depois de alguém arrumar o cômodo. O hóspede vai comparar a imagem com o lugar.
+
+Mantenha idênticos: {fixos} Não reforme, não troque materiais e não mude o tamanho do cômodo.
+
+Arrumação: {arrumacao}
+
+Objetos novos, somente estes: {objetos}
+
+Luz: {luz}
+
+Câmera: mesmo ponto de vista e mesmo recorte. Corrija apenas a inclinação, deixando as linhas verticais da arquitetura retas.
+
+Realismo: preserve as irregularidades da foto real, como veios diferentes em cada peça de madeira, desenho não repetido do piso, reflexos nas superfícies brilhantes, juntas, leves marcas de uso e pequenas dobras. Cores contidas, sem madeira alaranjada. Contraste suave, com partes mais claras e partes mais escuras. Nitidez natural de lente, sem contornos marcados, sem superfícies lisas de plástico, sem aspecto de render ou catálogo. Sem texto acrescentado, sem flores e sem pessoas. Uma única imagem, na mesma proporção e orientação da foto anexada.

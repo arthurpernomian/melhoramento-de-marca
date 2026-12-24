@@ -2,7 +2,8 @@
 
 > **Mais recente (23/12/2026):** método oficial é o **Verti v2** (`docs/metodo-verti/metodo-v2.md`), enviado pelo usuário. Rodada 5 feita e comparada
 > com o OpenArt (`docs/metodo-verti/rodada-5.md`). Gerador escolhido pelo usuário: **ChatGPT, pelo Codex**. Rodada 7, com fotos reais: cozinha reprovada por parecer falsa. Rodada 8, refeita e
-> com duas versões, aguardando avaliação: `docs/metodo-verti/rodada-8-realismo.md`.
+> com duas versões, **aprovada e salva como Padrão 01**: `padroes/01-interiores-natural/PADRAO.md`.
+> Pendente: local privado para as fotos reais aprovadas; completas de sala, quarto e jantar pela receita nova.
 > Rodada 6 (decoração solta): **composição 4 aprovada, sem flor**, com vaso vazio ou livro; **composição 1 aprovada como opção mais simples**: `docs/metodo-verti/rodada-6-decoracao.md`.
 > O kit com as 10 referências e o PDF está com o usuário; guardar no Drive, pois a cópia desta máquina é temporária.
 
