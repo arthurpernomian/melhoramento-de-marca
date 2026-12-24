@@ -48,3 +48,5 @@
   fronha, testar conjunto de cama de cores diferentes..."
 - **23/12/2026, decoração de referência:** "a 4, mas não coloque flor no vasinho. deixe um vasinhpo simples ou um livro."
 - **24/12/2026, segunda opção de decoração:** "gostei da versão 1 também. Que é mais simples. Deixe a versão 1 como opção para ser usada também"
+- **24/12/2026, primeiro teste com fotos reais:** o usuário indicou um anúncio público: "use as fotos dessa casa". Registro sem dados do anúncio em
+  `docs/metodo-verti/rodada-7-fotos-reais.md`.
