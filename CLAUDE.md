@@ -35,6 +35,7 @@ Empresa de melhoramento de marca.
 - **Toda geração parte da foto original recebida, nunca de uma imagem feita com IA**, inclusive ao refazer uma imagem com erro
   (usuário, 24/12/2026: "sempre use a imagem inicial como referencia [...] nunca faça isso").
 - **Uma imagem por pedido:** não gerar de novo para corrigir erro. Mandar a imagem que sair e dizer qual é o defeito (usuário, 24/12/2026: "só me mande a imagem que você gerar").
+- **Estudo, relatório ou documento: mandar só o arquivo.** Nunca colar o conteúdo no chat (usuário, 24/12/2026: "NUNCA mande assim! so quero o arquivo").
 - **Comparações sempre lado a lado**, numa imagem só (usuário, 24/12/2026).
 - **Gerador em uso:** OpenArt, GPT Image 2.6 (usuário, 24/12/2026). Receita em `docs/geradores.md`.
 - **Método de base das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
