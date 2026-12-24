@@ -58,3 +58,4 @@
   resultado. Não quero que ele se perca ou fique diferente com o passar do tempo. de sugestões também para do que fazer para preservar as identidades que
   formos montando ao longo do tempo". Guia de pedidos com referências: `docs/como-pedir.md`.
 - **24/12/2026, teste de gerador:** "Testa o Padrão 01 no GPT Image 2.6 do OpenArt". Registro em `docs/metodo-verti/rodada-9-padrao-01-no-openart.md`.
+- **24/12/2026, gerador:** "usa a open art por enquanto. o que eu gostei da open art é a iluminação que não estão vibrantes e parecendo estouradas. no gpt a diferença é pouca da cor, mas tem um pouco de diferença. No futuro nós vamos usar o gpt então corrija isso". Substitui "Seguir com o ChatGPT". Receita e ajuste: `docs/geradores.md`.
