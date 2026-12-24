@@ -22,7 +22,7 @@ Empresa de melhoramento de marca.
   profissionais (usuário, 23/12/2026).
 - **Decoração solta pode entrar** (manta, almofada, fronha, roupa de cama de outra cor, tapete, vaso), desde que não mude o imóvel nem os móveis
   (usuário, 23/12/2026). Referência aprovada: composição 4, **sem flor no vaso**
-  (vaso simples vazio ou um livro). Pedido em `docs/metodo-verti/rodada-6-decoracao.md`.
+  (vaso simples vazio ou um livro). Segunda opção aprovada, mais simples: composição 1 (cama branca e manta areia). Pedido em `docs/metodo-verti/rodada-6-decoracao.md`.
 - **Método oficial das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
   Não mudar os textos dos pedidos sem ordem do usuário. As 10 referências e o PDF são de terceiros: não entram neste repositório público.
 - Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.

@@ -1,4 +1,4 @@
-# Rodada 6 · decoração solta (23/12/2026): composição 4 aprovada, sem flor
+# Rodada 6 · decoração solta (23/12/2026): composição 4 aprovada, sem flor; composição 1 aprovada como opção mais simples
 
 Pedido do usuário em `DECISOES.md`. Base: a versão escolhida da rodada 5 (quarto fictício). ChatGPT pelo Codex, uma amostra por composição, 1536 x 1024.
 Este pedido é novo e complementa o kit; os textos A a G do método não mudaram.
