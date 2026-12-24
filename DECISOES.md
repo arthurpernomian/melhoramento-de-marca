@@ -57,3 +57,4 @@
 - **24/12/2026, Padrão 01 aprovado:** "Salve esse como o nosso primeiro padrão de montagem. Salve o passo a passo que usamos para chegarmos nesse
   resultado. Não quero que ele se perca ou fique diferente com o passar do tempo. de sugestões também para do que fazer para preservar as identidades que
   formos montando ao longo do tempo". Guia de pedidos com referências: `docs/como-pedir.md`.
+- **24/12/2026, teste de gerador:** "Testa o Padrão 01 no GPT Image 2.6 do OpenArt". Registro em `docs/metodo-verti/rodada-9-padrao-01-no-openart.md`.
