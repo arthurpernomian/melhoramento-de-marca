@@ -25,10 +25,13 @@ Empresa de melhoramento de marca.
   (vaso simples vazio ou um livro). Segunda opção aprovada, mais simples: composição 1 (cama branca e manta areia). Pedido em `docs/metodo-verti/rodada-6-decoracao.md`.
 - **Duas versões por foto:** simples (nenhum ou mínimo objeto novo) e completa. Móveis soltos, como bancos, podem mudar de lugar
   (usuário, 24/12/2026). Receita: Padrão 01.
-- **PADRÃO 01 APROVADO (usuário, 24/12/2026):** `padroes/01-interiores-natural/PADRAO.md`. Toda foto de imóvel segue esse passo a passo e usa o
-  `gerar.py` de lá, sem editar os textos. Tem prioridade sobre os pedidos antigos. Padrão aprovado não se altera; regras em `padroes/README.md`.
+- **MÉTODO EM USO: Padrão 02**, `padroes/02-interiores-realismo/PADRAO.md` (usuário, 24/12/2026: "adicione os estudos de realismo no nosso método").
+  É o Padrão 01 em inglês com os estudos de realismo; o 01 fica guardado, sem alteração.
+- **Sempre a verdade:** "Eu nunca quero que você concorde comigo se for para me agradar. quero sempre a verdade" (usuário, 24/12/2026).
+  Conferir antes de concordar; dizer defeitos e discordâncias com clareza.
+- **PADRÃO 01 APROVADO (usuário, 24/12/2026):** `padroes/01-interiores-natural/PADRAO.md`. Base do Padrão 02; não editar os textos. Tem prioridade sobre os pedidos antigos. Padrão aprovado não se altera; regras em `padroes/README.md`.
 - **Pedido de geração de imagem sempre em inglês americano** (usuário, 24/12/2026: "Quero que você sempre use o ingles americano na geração de
-  imagens"), em qualquer gerador. Para o Padrão 01, usar `padroes/01-interiores-natural-en/gerar.py`. A conversa e os documentos seguem em português.
+  imagens"), em qualquer gerador. Usar o `gerar.py` do Padrão 02. A conversa e os documentos seguem em português.
 - **Toda geração parte da foto original recebida, nunca de uma imagem feita com IA**, inclusive ao refazer uma imagem com erro
   (usuário, 24/12/2026: "sempre use a imagem inicial como referencia [...] nunca faça isso").
 - **Imagem com erro** (objeto inventado ou sumido, móvel torto, marca trocada): corrigir o pedido e gerar de novo, **no máximo duas vezes**. Se o erro

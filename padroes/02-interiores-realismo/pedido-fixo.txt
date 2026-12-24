@@ -1,0 +1,17 @@
+Use only the built-in image_gen tool (no API key, no CLI, no code-based editing), once, passing the attached image as input, and save the result unchanged in the current directory as foto.png. Pass the following request to the tool literally:
+
+Edit the attached photo, a real room in a vacation rental apartment. It must look like the same photo, taken on the same day by an interior photographer, after someone tidied the room. The guest will compare the image with the actual place.
+
+Keep identical: {fixos} Do not renovate, do not swap materials, and do not change the size of the room.
+
+Tidying: {arrumacao}
+
+New objects, only these: {objetos}
+
+Light: {luz}
+
+{realismo}
+
+Camera: same viewpoint and same framing. Correct only the tilt, keeping the vertical lines of the architecture straight.
+
+Realism: preserve the irregularities of the real photo, such as different grain in each piece of wood, non-repeating floor pattern, reflections on glossy surfaces, joints, light signs of use, and small creases. Restrained colors, no orange-looking wood. Soft contrast, with some lighter areas and some darker areas. Natural lens sharpness, with no hard outlines, no smooth plastic-looking surfaces, and no rendered or catalog look. No added text, no flowers, and no people. A single image, in the same aspect ratio and orientation as the attached photo.

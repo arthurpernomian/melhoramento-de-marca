@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | 01 | Interiores natural | Fotos de imóvel para anúncio | 24/12/2026 | `5d6bedb91f29` |
 | 01 (inglês) | Interiores natural | O mesmo, com o pedido em inglês americano | tradução pedida em 24/12/2026 | ver `LEIA.md` da pasta |
+| 02 | Interiores realismo (**em uso**) | O 01 em inglês com os estudos de realismo | entrou no método em 24/12/2026 | ver `git log` da pasta |
 
 ## Regras para não perder a identidade
 1. **Padrão aprovado não se edita.** Mudança pedida pelo usuário vira pasta nova (02, 03...), com a data e as palavras dele.

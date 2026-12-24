@@ -6,7 +6,7 @@
 > pouca da cor, mas tem um pouco de diferença. No futuro nós vamos usar o gpt então corrija isso"
 
 - Modelo `gpt-image-2-6-sunburst`, `image2image`, foto original como única referência, 2k, qualidade média, PNG, `autoEnhancePrompt` desligado, uma imagem.
-- Texto: `python3 gerar.py comodo.json | tail -n +3`, dentro de `padroes/01-interiores-natural-en/` (inglês americano), sem mudar nada. Projeto "Personal Project", sem pasta.
+- Texto: `python3 gerar.py comodo.json | tail -n +3`, dentro de `padroes/02-interiores-realismo/`, sem mudar nada. Projeto "Personal Project", sem pasta.
 - Custo real: 80 créditos em duas imagens (a tabela indicava 34 cada). Conferir o saldo antes e depois.
 
 ## Para o futuro: ChatGPT pelo Codex, com ajuste de luz e cor
@@ -37,4 +37,4 @@ Traduzido do texto testado em português; a versão em inglês deste parágrafo 
 - Cozinha: duas correções. A primeira tirou o terceiro banquinho e refez o pé da mesa, mas criou emendas nos azulejos e canelou o painel liso da janela.
   A segunda corrigiu isso. Restou a marca do forno, que na foto original não dá para ler e sai com letras inventadas.
 - O que resolveu: dizer a quantidade exata ("exactly two stools, never three") e descrever azulejo, janela e pé da mesa um por um.
-- Custo: 118 créditos nas três imagens. Os estudos continuam sem salvar, por ordem do usuário.
+- Custo: 118 créditos nas três imagens. Depois do teste, o usuário mandou incluir os estudos no método: Padrão 02.
