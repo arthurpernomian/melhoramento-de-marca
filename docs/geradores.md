@@ -6,14 +6,16 @@
 > pouca da cor, mas tem um pouco de diferença. No futuro nós vamos usar o gpt então corrija isso"
 
 - Modelo `gpt-image-2-6-sunburst`, `image2image`, foto original como única referência, 2k, qualidade média, PNG, `autoEnhancePrompt` desligado, uma imagem.
-- Texto: `python3 gerar.py comodo.json | tail -n +3`, dentro de `padroes/01-interiores-natural/`, sem mudar nada. Projeto "Personal Project", sem pasta.
+- Texto: `python3 gerar.py comodo.json | tail -n +3`, dentro de `padroes/01-interiores-natural-en/` (inglês americano), sem mudar nada. Projeto "Personal Project", sem pasta.
 - Custo real: 80 créditos em duas imagens (a tabela indicava 34 cada). Conferir o saldo antes e depois.
 
 ## Para o futuro: ChatGPT pelo Codex, com ajuste de luz e cor
 
-O Padrão 01 continua travado e igual. Só no ChatGPT, acrescentar o parágrafo abaixo entre "Luz" e "Câmera". **Aguarda aprovação do usuário** nas imagens de teste.
+O Padrão 01 continua travado e igual. Só no ChatGPT, acrescentar o parágrafo abaixo entre "Light" e "Camera". **Aguarda aprovação do usuário** nas imagens de teste.
 
-> Exposição e cor: exponha para as áreas claras, um pouco mais baixo que o normal, com aparência calma. Paredes, azulejos, geladeira e lençóis são brancos neutros, sem rosa, lilás ou azul, em cinza muito claro com passagem suave de tom, nunca branco puro nem uma mancha uniforme. Brilho forte só no reflexo da lâmpada ou na janela, quando já existem na foto. Madeiras no castanho dourado da foto original, sem avermelhar nem acinzentar. Saturação baixa e sombras macias com detalhe.
+> Exposure and color: expose for the light areas, slightly lower than normal, with a calm look. Walls, tiles, refrigerator, and sheets are neutral whites, with no pink, lilac, or blue, in very light gray with smooth tonal transitions, never pure white and never a flat uniform patch. Strong highlights only in the lamp or window reflection, when they already exist in the photo. Wood in the golden brown of the original photo, neither reddish nor grayish. Low saturation and soft shadows with detail.
+
+Traduzido do texto testado em português; a versão em inglês deste parágrafo ainda não foi testada.
 
 ### Medidas (claridade L de 0 a 100; duas fotos, duas amostras novas de cada)
 

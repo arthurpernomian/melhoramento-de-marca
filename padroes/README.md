@@ -3,6 +3,7 @@
 | Nº | Nome | Para quê | Aprovado em | Commit de recuperação |
 |---|---|---|---|---|
 | 01 | Interiores natural | Fotos de imóvel para anúncio | 24/12/2026 | `5d6bedb91f29` |
+| 01 (inglês) | Interiores natural | O mesmo, com o pedido em inglês americano | tradução pedida em 24/12/2026 | ver `LEIA.md` da pasta |
 
 ## Regras para não perder a identidade
 1. **Padrão aprovado não se edita.** Mudança pedida pelo usuário vira pasta nova (02, 03...), com a data e as palavras dele.

@@ -27,6 +27,9 @@ Empresa de melhoramento de marca.
   (usuário, 24/12/2026). Receita: Padrão 01.
 - **PADRÃO 01 APROVADO (usuário, 24/12/2026):** `padroes/01-interiores-natural/PADRAO.md`. Toda foto de imóvel segue esse passo a passo e usa o
   `gerar.py` de lá, sem editar os textos. Tem prioridade sobre os pedidos antigos. Padrão aprovado não se altera; regras em `padroes/README.md`.
+- **Pedido de geração de imagem sempre em inglês americano** (usuário, 24/12/2026: "Quero que você sempre use o ingles americano na geração de
+  imagens"), em qualquer gerador. Para o Padrão 01, usar `padroes/01-interiores-natural-en/gerar.py`. A conversa e os documentos seguem em português.
+- **Gerador em uso:** OpenArt, GPT Image 2.6 (usuário, 24/12/2026). Receita em `docs/geradores.md`.
 - **Método de base das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
   Não mudar os textos dos pedidos sem ordem do usuário. As 10 referências e o PDF são de terceiros: não entram neste repositório público.
 - Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.
