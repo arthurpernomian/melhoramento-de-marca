@@ -68,3 +68,4 @@
 - **24/12/2026, distorção:** "não inclua a correção de distorção no método". O método segue sendo o Padrão 02, com a foto original sem correção prévia.
 - **24/12/2026, estudo de cores:** "Quero que você faça um estudo de cores e iluminação e os sentimentos e sensações que isso passa. O que cada tom passa de emoção, cores que combinam, cores que não combinam...", seguindo o roteiro "Pesquisador Profissional" enviado por ele. Entregue em `docs/estudos/reports/Cores luz e emoções.md`. Não altera o método sem ordem dele.
 - **24/12/2026, entrega de estudos:** "Eu já disse. NUNCA mande assim! so quero o arquivo". Estudos e documentos vão como arquivo, sem colar o texto no chat.
+- **25/12/2026, revisão do estudo de cores:** o usuário enviou o parecer de revisão independente (`docs/estudos/reports/Revisao Cores luz e emoções v1.md`), sem outra instrução. Feito: versão 2.0 do estudo, com os 16 achados aplicados. Não altera o método sem ordem dele.
