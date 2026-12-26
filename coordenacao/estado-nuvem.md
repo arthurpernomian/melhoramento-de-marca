@@ -1,2 +1,3 @@
 # Estado da NUVEM
-23/12/2026: repositório e ambiente prontos; sessão do PC pedida. Próximo: ver a resposta da tarefa 001 e testar as chaves.
+26/12/2026: sessão trocada pela skill `continuar-projeto`. Estado completo em `docs/PROXIMA_SESSAO.md`.
+Feito: Padrão 02 em uso, três estudos entregues para revisão, skill de troca de sessão. Próximo: avaliação do usuário sobre os estudos.

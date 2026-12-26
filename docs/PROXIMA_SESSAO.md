@@ -1,32 +1,69 @@
-# Estado do projeto (23/12/2026)
+# Estado do projeto (26/12/2026)
 
-> **Mais recente (23/12/2026):** método oficial é o **Verti v2** (`docs/metodo-verti/metodo-v2.md`), enviado pelo usuário. Rodada 5 feita e comparada
-> com o OpenArt (`docs/metodo-verti/rodada-5.md`). Gerador em uso desde 24/12/2026: **OpenArt, GPT Image 2.6**; ChatGPT fica para o futuro, com ajuste de luz aguardando aprovação (`docs/geradores.md`). **Método em uso: Padrão 02** (`padroes/02-interiores-realismo/PADRAO.md`), em inglês e com os estudos de realismo. Correção da distorção de celular testada na cozinha e no quarto (`ferramentas/endireitar.py`, resultado em `docs/geradores.md`), **recusada pelo usuário em 24/12/2026: não usar**. A foto original entra no gerador sem correção. **Estudo de cores e iluminação** (24/12/2026): **versão 2.0 em `docs/estudos/reports/Cores luz e emoções v2.md`** (25/12/2026, aplica o parecer de revisão salvo ao lado; a 1.0 continua guardada em `Cores luz e emoções.md`), com notas em `docs/estudos/research_notes/`; é estudo para revisão, ainda não virou regra do método. Decisões pendentes do usuário estão na seção 6 dele. **Dois estudos novos (26/12/2026), versão 1.0, para revisão, sem mudar o método:** `docs/estudos/reports/Câmera enquadramento e sensações.md` e `docs/estudos/reports/Imagem realista sem cara de IA.md`, com notas em `docs/estudos/research_notes/`. Cada um lista na seção 6 as decisões que ficam com o usuário. Roteiro usado: `docs/estudos/roteiro-pesquisador-profissional.md`. **Troca de sessão:** skill `continuar-projeto` em `.claude/skills/`. Rodada 7, com fotos reais: cozinha reprovada por parecer falsa. Rodada 8, refeita e
-> com duas versões, **aprovada e salva como Padrão 01**: `padroes/01-interiores-natural/PADRAO.md`.
-> Pendente: local privado para as fotos reais aprovadas; completas de sala, quarto e jantar pela receita nova.
-> Rodada 6 (decoração solta): **composição 4 aprovada, sem flor**, com vaso vazio ou livro; **composição 1 aprovada como opção mais simples**: `docs/metodo-verti/rodada-6-decoracao.md`.
-> O kit com as 10 referências e o PDF está com o usuário; guardar no Drive, pois a cópia desta máquina é temporária.
+Escrito pela sessão da NUVEM ao trocar de sessão, pela skill `continuar-projeto`. Ordem de leitura: `CLAUDE.md`, `COLABORACAO.md`,
+este arquivo, `DECISOES.md`. As regras fixas estão no `CLAUDE.md`; aqui fica só o estado.
 
-## Feito
-- Repositório público `arthurpernomian/melhoramento-de-marca` e divisão PC / NUVEM.
-- Ambiente próprio na nuvem, `melhoramento-de-marca`: mesma instalação e rede aberta do `Canal-Hist-rias-Stickerman`.
-  A instalação automática só será provada quando uma sessão nova abrir nele.
-- Não copiados: chaves do YouTube (são dos canais) e as do Drive por script (`GDRIVE_*`; o conector do Drive cobre o uso normal).
-- Chave da ElevenLabs funcionando no ambiente (200 em modelos, vozes e conta, 23/12).
-- PC preparado (tarefa 001). Falta conferir numa sessão aberta na pasta do projeto.
-- Codex: plugin 1.0.6 e programa 0.180.0 instalados na máquina atual da nuvem, que é temporária.
+## Onde paramos
+- **Método em uso:** Padrão 02 (`padroes/02-interiores-realismo/`), gerador OpenArt GPT Image 2.6, a foto original entra sem correção.
+  Travas dos padrões 01, 01-en e 02 conferidas em 26/12/2026: todas ok.
+- **Últimas imagens válidas da casa de teste** (cozinha e quarto, versão simples, Padrão 02): geradas em 24/12/2026.
+  O quarto saiu com o pé do armário arredondado, igual ao original. O usuário disse "não quero o pé do armário arrendondado";
+  `docs/geradores.md` registra que ele ficou com a versão de pé reto do teste de distorção. Ponto não reconciliado: perguntar antes de gerar o quarto de novo.
+- **Três estudos entregues, todos para revisão, nenhum mudou o método:**
+  - `docs/estudos/reports/Cores luz e emoções v2.md` (25/12; a 1.0 e os dois pareceres de revisão estão na mesma pasta).
+    O parecer corrigido (`Revisao Cores luz e emoções v1 corrigida.md`) chegou depois da v2 e **ainda não foi aplicado a ela**.
+  - `docs/estudos/reports/Câmera enquadramento e sensações.md` (26/12, versão 1.0).
+  - `docs/estudos/reports/Imagem realista sem cara de IA.md` (26/12, versão 1.0).
+  - Notas de pesquisa em `docs/estudos/research_notes/`. Roteiro obrigatório dos estudos: `docs/estudos/roteiro-pesquisador-profissional.md`.
+- **Skill de troca de sessão:** `.claude/skills/continuar-projeto/` (26/12). Pacote para o usuário salvar na conta: `entregas/continuar-projeto.skill`.
 
-## Em andamento
-- Fotos: usuário quer perspectivas novas sem mudar os objetos. Estudo, teste e método proposto em `docs/estudo-fotografia.md`, aguardam avaliação. Imagem pelo Codex com o plano do ChatGPT (login feito).
-- Automação do Instagram da empresa nova: proposta em `docs/instagram.md`.
-- iFood responde 403 a acesso automático da nuvem. Cardápio: pedir prints ou o link aberto no navegador do PC.
+## O que os estudos acharam e toca regras do projeto (decisão é do usuário; nada foi mudado)
+- O gerador em uso refaz a imagem inteira; a OpenAI diz que parte idêntica exige colar os pixels originais por cima. Conflita com a regra
+  "a IA não refaz a imagem inteira". O OpenArt não expõe máscara nem `complexity` para este modelo.
+- De uma foto só, posição nova de câmera exige inventar o que a foto não registrou. "Perspectivas diferentes" fiéis = variações de enquadramento
+  (geral, média, detalhe) ou outra foto real.
+- "Luxo por ângulo e sombra": apoio fraco ou contrário para cômodos; fotos claras e com luz bem distribuída se ligam a mais procura (EUA, correlação).
+- Decoração solta inserida por edição é o ponto mais sensível diante da regra do Airbnb sobre edição digital. iFood: imagem de IA pede aviso de ilustrativa.
+- Cada estudo lista na seção 6 as decisões pendentes do usuário (9 em cores v2, 9 em câmera, 12 em imagem realista).
 
-## Pendências do usuário
-- Criar a conta profissional do Instagram e conectá-la no Buffer.
-- Nome da empresa (o atual é provisório).
-- Ok nas duas propostas do `CLAUDE.md`.
-- Pasta do Drive para originais e finais.
-- Depois da tarefa 001: pôr a pasta do projeto no Remote Control do app do Claude no PC.
+## Ofertas feitas e SEM RESPOSTA do usuário (não tratar como aprovadas; não gerar imagem sem o ok dele)
+- Teste de um pedido mais curto na cozinha (uma imagem).
+- Quarto com pé de armário reto, sem a correção de distorção (uma imagem).
+- Teste "foto clara com sombra só em pontos" na cozinha (uma imagem).
+- Voltar o título antigo do estudo de cores, se ele preferir.
+- Aplicar o parecer corrigido ao estudo de cores (viraria versão 2.1).
+
+## Testado e recusado (não tentar de novo sem ordem dele)
+- Correção de distorção por cálculo (`ferramentas/endireitar.py`): "não inclua a correção de distorção no método" (24/12).
+- Gerar de novo para corrigir defeito: recusado. Uma imagem por pedido; mandar a que sair e dizer o defeito.
+- Colar estudo ou documento no chat: recusado. Só o arquivo.
+- Versões antigas do método de fotos (anteriores ao Verti v2 e ao Padrão 01): descartadas, ver `DECISOES.md`.
+
+## Próximos passos, em ordem
+1. Esperar a avaliação do usuário sobre os três estudos e as decisões da seção 6 de cada um.
+2. Se ele mandar revisão dos dois estudos novos, aplicar em versão nova (a anterior fica guardada), conferindo cada ponto na fonte.
+3. Só com ordem dele: virar em regra ou em Padrão novo (03) o que ele aprovar dos estudos.
+4. Versões completas e outros cômodos: o campo `realismo` do Padrão 02 só existe para cozinha-simples e quarto-simples.
+
+## Pendências do usuário (antigas, ainda abertas)
+- Aprovar ou não a luz corrigida do ChatGPT (gerador futuro).
+- Pasta do Drive para originais e finais, e local privado para as fotos reais aprovadas.
+- Nome da empresa (Verti é provisório) e ok nas propostas do fim do `CLAUDE.md`.
+- Conta profissional do Instagram no Buffer (`docs/instagram.md`).
+- Regras e fotos do iFood: a nuvem recebe 403; pedir prints ou abrir no PC.
+- Autorização do dono do anúncio antes de publicar ou usar como portfólio as fotos da casa de teste.
+
+## Onde estão os arquivos
+- **No repositório (público):** método, padrões, estudos, decisões, skill. Nada de cliente.
+- **Fora do repositório:** fotos originais da casa de teste e as imagens geradas ficavam na pasta temporária da sessão que fechou em 26/12/2026;
+  essa pasta some com a sessão. Antes de fechar, o pacote `casa1-finais.zip` (originais, finais do Padrão 02 e comparações lado a lado)
+  foi enviado ao usuário pelo chat. As imagens geradas também ficam na biblioteca do OpenArt (projeto "Personal Project").
+- **OpenArt:** plano Plus, cerca de 6.285 créditos em 24/12 (cada imagem custa perto de 40). Receita em `docs/geradores.md`.
+  As referências enviadas da cozinha e do quarto originais estão anotadas lá; se não estiverem, enviar a foto original de novo.
+
+## Inconsistências conhecidas, não corrigidas
+- `gerar.py` do Padrão 02 ainda descreve o ChatGPT como gerador (arquivo travado; só muda em padrão novo).
+- O estudo de cores v2 chama de "ângulo e enquadramento" atributos do estudo do Airbnb que medem a posição do assunto no quadro.
 
 ## O PC (medido em 21/12/2026 pelo projeto Estudos)
 Windows 11 Pro, i5-12400F, 32 GB de RAM, RTX 5060 Ti 16 GB, Blender 5.3.1, Python 3.12, ffmpeg 9.1, Drive em `G:`.
