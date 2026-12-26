@@ -55,9 +55,11 @@ este arquivo, `DECISOES.md`. As regras fixas estão no `CLAUDE.md`; aqui fica s�
 
 ## Onde estão os arquivos
 - **No repositório (público):** método, padrões, estudos, decisões, skill. Nada de cliente.
-- **Fora do repositório:** fotos originais da casa de teste e as imagens geradas ficavam na pasta temporária da sessão que fechou em 26/12/2026;
-  essa pasta some com a sessão. Antes de fechar, o pacote `casa1-finais.zip` (originais, finais do Padrão 02 e comparações lado a lado)
-  foi enviado ao usuário pelo chat. As imagens geradas também ficam na biblioteca do OpenArt (projeto "Personal Project").
+- **Fora do repositório:** o pacote `casa1-finais.zip`. O usuário reenviou em 26/12/2026 e mandou guardar as fotos para usar quando ele pedir
+  e ir acrescentando ao zip o que fizer sentido. Conteúdo hoje (34 arquivos): `orig/01.jpg` a `26.jpg` (originais), `r13/` e `r14/` (cozinha e quarto
+  gerados e as comparações lado a lado). Na sessão ele é aberto numa pasta temporária fora do repositório, que some com a sessão.
+  **Antes de fechar a sessão:** se houve criação nova, refazer o zip com ela e mandar ao usuário pelo chat. **Sessão nova:** se precisar das fotos,
+  pedir o zip ao usuário. As imagens geradas também ficam na biblioteca do OpenArt (projeto "Personal Project").
 - **OpenArt:** plano Plus, cerca de 6.285 créditos em 24/12 (cada imagem custa perto de 40). Receita em `docs/geradores.md`.
   As referências enviadas da cozinha e do quarto originais estão anotadas lá; se não estiverem, enviar a foto original de novo.
 

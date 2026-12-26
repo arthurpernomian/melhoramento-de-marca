@@ -42,6 +42,9 @@ Empresa de melhoramento de marca.
 - **Gerador em uso:** OpenArt, GPT Image 2.6 (usuário, 24/12/2026). Receita em `docs/geradores.md`.
 - **Método de base das imagens:** `docs/metodo-verti/metodo-v2.md` (usuário, 23/12/2026). Pedidos prontos em `docs/metodo-verti/pedidos/`.
   Não mudar os textos dos pedidos sem ordem do usuário. As 10 referências e o PDF são de terceiros: não entram neste repositório público.
+- **Pacote de fotos (usuário, 26/12/2026):** as fotos ficam guardadas para usar só quando ele pedir. A sessão não guarda arquivo e o repositório é
+  público, então o pacote viaja pelo chat: ao criar algo que valha (final, comparação lado a lado, original novo), incluir no zip e, antes de fechar
+  a sessão, mandar o zip atualizado ao usuário. A sessão nova pede o zip se precisar das fotos. Detalhes em `docs/PROXIMA_SESSAO.md`.
 - Segredos (chaves, tokens) nunca vão para o repositório nem para o chat.
 - Arquivos pesados não vão para o git (ver `COLABORACAO.md`, parte 7).
 
