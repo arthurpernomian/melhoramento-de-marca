@@ -3,6 +3,8 @@
 **Toda sessão começa lendo, nesta ordem:** `COLABORACAO.md` (quem faz o quê), `docs/PROXIMA_SESSAO.md` (estado atual)
 e `DECISOES.md` (o que o usuário decidiu, com data e as palavras dele).
 
+**Troca de sessão:** seguir a skill `continuar-projeto` (`.claude/skills/continuar-projeto/SKILL.md`), criada a pedido do usuário em 26/12/2026.
+
 ## O que é
 Empresa de melhoramento de marca.
 1. **Agora:** fotos de anúncios do Airbnb mal tiradas, mal posicionadas ou que não valorizam o imóvel.
